@@ -19,14 +19,13 @@ Wanneer de gebruiker begint met typen komt er een succes icon in beeld. Wanneer 
 
 ### Email
 Een Email moet een bepaald patroon hebben. Wanneer de gebruiken een onjuiste email invoert die je de onderstaande error. Wanneer de email valide is, krijgt de gebruiker weer het succes icoon te zien.
-<br><br>
+
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995676-a4ee0c0e-1347-47ef-a01f-abfc2863ebb9.png">
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995680-cface237-e0d2-4bc5-8933-8be82f8fbade.png">
 
 ### Wachtwoord
 Op dit moment heb ik nog weinig eisen aan het wachtwoord gesteld. Ze moeten alleen een waarden hebben en de waarde van beide wachtwoord velden moeten gelijk zijn. Wanneer dit niet het geval is, krijg je weer een error
 
-<br><br>
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995683-f4586bd2-509e-4ce2-8405-68b778c538a0.png">
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995686-89085034-01a3-4659-bf1c-9616ea207bd4.png">
 
