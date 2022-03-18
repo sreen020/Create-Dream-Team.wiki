@@ -37,3 +37,9 @@ In de code hierboven zie je het volgende gebeuren:
 - Wanneer de gebruiker 6 characters in het postcode veld en minimaal 1 cijfer in het huisnummer veld heeft ingevoerd, wordt de fetchAdres functie ge-invoked.
 - In deze fetchAdres functie wordt data van de api gehaald, deze data komt overeen met de gegevens die zijn ingevoerd door de gebruiker
 - Deze opgehaalde data vul ik nu in de “straatnaam” en “stad” velden
+
+
+<img width="800" src="https://user-images.githubusercontent.com/55760122/158993235-9360b607-09d5-48dc-8cee-141ad87c177f.png">
+<img width="800" src="https://user-images.githubusercontent.com/55760122/158993300-2e244f7e-5d06-4007-a802-f8a80ebddc5e.png">
+
+
