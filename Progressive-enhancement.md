@@ -35,3 +35,16 @@ Op dit moment heb ik nog weinig eisen aan het wachtwoord gesteld. Ze moeten alle
 
 Zie: <a href="https://github.com/sreen020/Create-Dream-Team/wiki/Third-party-API">deze pagina</a>
 
+
+## Drag and drop
+Binnen deze applicatie is het mogelijk om spelers op de door jouw gekozen positie te slepen. Dit gebeurt m.b.v. de drag and drop webapi. 
+Natuurlijk heb je wel javascript nodig om dit te kunnen uitvoeren
+
+Wanneer de gebruiker geen javascript gebruikt is deze functionaliteit nog steeds te gebruiken. In plaats van de drag and drop komen hier nu select velden waarmee de gebruiker de naam kan selecteren die in de linker kolom staat. 
+
+<img width="800" src="https://user-images.githubusercontent.com/55760122/159006153-e6c9164e-87ef-4a10-84d7-d1f0b9b74bfa.png">
+
+
+Wanneer de gebruiker wel javascript gebruikt ziet het dit anders. Er staan nu posities in het veld. De gebruiker kan een speler uit de linker kolom pakken en slepen naar de positie waar hij deze speler wilt hebben. Deze speler komt dan op deze positie te staan. Wanneer je iets wilt aanpassen kan hem gewoon weer oppakken en terug slepen naar de "drop here" kolom die verschijnt tijdens het slepen.
+
+<img width="800" src="https://user-images.githubusercontent.com/55760122/159006630-44c4c9f0-aac8-4cc3-a560-e8242525a67c.png">
