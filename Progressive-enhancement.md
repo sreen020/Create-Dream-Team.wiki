@@ -29,3 +29,9 @@ Op dit moment heb ik nog weinig eisen aan het wachtwoord gesteld. Ze moeten alle
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995683-f4586bd2-509e-4ce2-8405-68b778c538a0.png">
 <img width="800" src="https://user-images.githubusercontent.com/55760122/158995686-89085034-01a3-4659-bf1c-9616ea207bd4.png">
 
+
+
+## Straatnaam autofill
+
+Zie: <a href="https://github.com/sreen020/Create-Dream-Team/wiki/Third-party-API">deze pagina</a>
+
